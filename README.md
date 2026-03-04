@@ -81,6 +81,9 @@ The trained model achieved:
 
 This demonstrates the potential of using **AI-powered aerial detection systems for disaster response**.
 
+![WhatsApp Image 2026-03-04 at 18 37 23](https://github.com/user-attachments/assets/e386d70e-3a9b-4400-9e05-ca1a8667fa2e)
+![WhatsApp Image 2026-03-04 at 18 37 24](https://github.com/user-attachments/assets/185b95d5-c780-4a43-a453-406997126467)
+
 ---
 
 ## 📈 Future Work
